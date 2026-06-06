@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="spark-master2-exercices,spark-master2-exercices.main,spark-master2-exercices.test,spark-master2_228,spark-master2_228.main,spark-master2_228.test" />
+  </component>
+</project>
